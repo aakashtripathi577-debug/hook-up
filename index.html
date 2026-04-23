@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hook Generator</title>
+</head>
+<body>
+  <h1>YouTube Hook Generator</h1>
+
+  <input type="text" id="topic" placeholder="Enter topic">
+  <button onclick="generateHook()">Generate</button>
+
+  <p id="result"></p>
+
+  <script>
+    function generateHook() {
+      let topic = document.getElementById("topic").value;
+
+      let hooks = [
+        "You won't believe this about " + topic,
+        "Stop scrolling if you care about " + topic,
+        "This changed everything about " + topic
+      ];
+
+      let random = hooks[Math.floor(Math.random() * hooks.length)];
+      document.getElementById("result").innerText = random;
+    }
+  </script>
+</body>
+</html>
+
